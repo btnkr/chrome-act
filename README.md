@@ -11,7 +11,7 @@
 
 ### 1. 安装 Skill
 
-复制 `chrome-act` 目录，保留 `chrome-act/SKILL.md` 这一层路径。Codex 放到 `~/.agents/skills/`，Claude Code 放到 `~/.claude/skills/`。
+复制 `chrome-act` 目录，保留 `chrome-act/SKILL.md` 这一层路径。Codex 可放到 `~/.codex/skills/` 或 `~/.agents/skills/`，Claude Code 放到 `~/.claude/skills/`。
 
 ### 2. 配置 Chrome DevTools MCP
 
@@ -62,3 +62,7 @@ Windows 启动问题和其他客户端见 [官方 MCP 配置指南](https://gith
 
 - **连不上 Chrome**。确认 Chrome 已启动、远程调试已开启，并查看浏览器是否在等待批准连接。
 - **连上了但找不到原来的标签页**。核对 MCP 是否用了 `--autoConnect`，以及 Chrome 是否选中了已有登录状态的浏览器配置。
+
+## 许可证
+
+MIT
