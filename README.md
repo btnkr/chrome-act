@@ -1,6 +1,6 @@
 # chrome-act
 
-[![skills.sh](https://www.skills.sh/b/btnkr/chrome-act)](https://www.skills.sh/btnkr/chrome-act)
+[![skills.sh](https://img.shields.io/badge/skills.sh-chrome--act-000000)](https://skills.sh/btnkr/chrome-act/chrome-act)
 
 让 Codex 或 Claude Code 用你已经登录的 Chrome 查资料、填表和核对结果。
 
