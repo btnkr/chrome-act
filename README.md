@@ -9,11 +9,25 @@
 
 ## 安装
 
-### 1. 安装 Skill
+### 1. 通过 Skills CLI 安装
+
+需要 Node.js 22.20 或更高版本：
+
+```bash
+npx skills add btnkr/chrome-act -g
+```
+
+更新已安装的 Skill：
+
+```bash
+npx skills update chrome-act -g
+```
+
+### 2. 手动安装 Skill
 
 复制 `chrome-act` 目录，保留 `chrome-act/SKILL.md` 这一层路径。Codex 可放到 `~/.codex/skills/` 或 `~/.agents/skills/`，Claude Code 放到 `~/.claude/skills/`。
 
-### 2. 配置 Chrome DevTools MCP
+### 3. 配置 Chrome DevTools MCP
 
 按客户端选择一条命令。已有 `chrome-devtools` 服务时，编辑原启动参数，将连接方式改为 `--autoConnect`。
 
@@ -46,7 +60,7 @@ claude mcp add --scope user chrome-devtools -- npx -y chrome-devtools-mcp@latest
 
 Windows 启动问题和其他客户端见 [官方 MCP 配置指南](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/client-configurations.md)。
 
-### 3. 连接 Chrome
+### 4. 连接 Chrome
 
 在已打开的 Chrome 中访问 `chrome://inspect/#remote-debugging`，启用远程调试。重新启动 Agent，首次调用浏览器工具时，在 Chrome 弹窗中允许连接。多用户配置下，Chrome 决定连接哪个配置。[官方连接说明](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/advanced-usage.md#automatically-connecting-to-a-running-chrome-instance)
 
