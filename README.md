@@ -1,5 +1,7 @@
 # chrome-act
 
+[![skills.sh](https://www.skills.sh/b/btnkr/chrome-act)](https://www.skills.sh/btnkr/chrome-act)
+
 让 Codex 或 Claude Code 用你已经登录的 Chrome 查资料、填表和核对结果。
 
 ## 环境要求
